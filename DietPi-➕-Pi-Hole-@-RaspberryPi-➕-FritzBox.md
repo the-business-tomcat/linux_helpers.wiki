@@ -1,7 +1,7 @@
 # DietPi
 
-Download: https://dietpi.com/#download
-Installation: https://dietpi.com/phpbb/viewtopic.php?f=8&t=9#p9
+* Download: https://dietpi.com/#download
+* Installation: https://dietpi.com/phpbb/viewtopic.php?f=8&t=9#p9
 
 ## Configuration
 
