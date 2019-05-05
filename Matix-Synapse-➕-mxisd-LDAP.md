@@ -14,8 +14,11 @@ Use [https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-speci
 
 ## Authentication with LDAP
 
+[https://github.com/kamax-matrix/mxisd/blob/master/docs/features/authentication.md](https://github.com/kamax-matrix/mxisd/blob/master/docs/features/authentication.md)
 
+Installation of REST provider needed:
+[https://github.com/kamax-matrix/matrix-synapse-rest-password-provider](https://github.com/kamax-matrix/matrix-synapse-rest-password-provider)
 
--> https://github.com/kamax-matrix/matrix-synapse-rest-password-provider
+## Directory listing with LDAP
 
-https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md
+[https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md](https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md)
