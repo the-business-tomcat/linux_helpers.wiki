@@ -22,3 +22,8 @@ Installation of REST provider needed:
 ## Directory listing with LDAP
 
 [https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md](https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md)
+
+# Configuration files
+
+## Apache 2
+
