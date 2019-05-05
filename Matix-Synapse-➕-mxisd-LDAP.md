@@ -6,11 +6,16 @@
 
 ## Installation on openSUSE
 
-Use [https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions](https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions), but every Python package with python3-...
+Use [https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions](https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions), but also every Python package with `python3-...`
 
 # mxisd
 
-https://github.com/kamax-matrix/mxisd/blob/master/docs/features/authentication.md
+[https://github.com/kamax-matrix/mxisd/blob/master/docs/getting-started.md](https://github.com/kamax-matrix/mxisd/blob/master/docs/getting-started.md)
+
+## Authentication with LDAP
+
+
+
 -> https://github.com/kamax-matrix/matrix-synapse-rest-password-provider
 
 https://github.com/kamax-matrix/mxisd/blob/master/docs/features/directory.md
