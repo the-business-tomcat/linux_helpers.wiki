@@ -6,6 +6,8 @@
 
 ## Installation on openSUSE
 
+This guide is primarily to use with openSUSE Leap 15.0, Apache 2.4, matrix-synapse build from sources and run as user and mxisd to run as jar file as user.
+
 Use [https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions](https://github.com/matrix-org/synapse/blob/master/INSTALL.md#platform-specific-instructions), but also every Python package with `python3-...`
 
 # mxisd
@@ -25,5 +27,16 @@ Installation of REST provider needed:
 
 # Configuration files
 
+Not complete, only important or changed parts.
+
 ## Apache 2
 
+[https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/vhost-matrix.conf](https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/vhost-matrix.conf)
+
+## mxisd
+
+[https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/mxisd.yaml](https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/mxisd.yaml)
+
+## matrix
+
+[https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/homeserver.yaml](https://github.com/the-business-tomcat/linux_helpers/blob/master/matrix.org/homeserver.yaml)
